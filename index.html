@@ -52,7 +52,30 @@ article:hover,.row:hover{border-color:#40e0d0}
 h1{background-image:linear-gradient(90deg,#0b7f75,#c2620c)}
 h2{color:#b45309}
 .cta a:first-child{background:linear-gradient(90deg,#40e0d0,#ffb877);color:#10262a}
-</style></head><body><nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+
+:root,:root[data-theme]{--ink:#063b47!important;--soft:#1f5b66!important;--line:#9ad9de!important;--accent:#046a78!important}
+html{background:#e6f8f8}
+body{background:linear-gradient(170deg,#d9f6f7 0%,#e9fafa 30%,#fff1e2 65%,#d9f6f7 100%)}
+nav{background:#063b47f5;border-color:#40c8d0}nav a{color:#ffe1c2}nav a:hover{color:#6fe3e8}
+h2{color:#a34a06}h3{color:#046a78}
+article,.row{background:linear-gradient(150deg,#f4fdfd,#fff6ec);border-color:#9ad9de}
+article:hover,.row:hover{border-color:#f59e4c}
+.chips li{background:#d5f3f5;border-color:#8fd6db;color:#063b47}
+.chips li:nth-child(even){background:#ffe7cf;border-color:#f8c592;color:#6e3204}
+li::marker{color:#c2620c}figcaption{color:#1f5b66}
+button{background:#ffe7cf;border-color:#c2620c;color:#7a3703}
+button[aria-pressed=true]{background:#046a78;border-color:#046a78;color:#fff}
+.cta a{background:#fff1e2}.cta a:first-child{background:linear-gradient(90deg,#40d9de,#ffb36b);color:#063b47}
+
+html{background:#e3f7f7}
+body{background:linear-gradient(90deg,#c4eff1,#f6fbf8 50%,#ffdfbd)}
+nav{top:calc(env(safe-area-inset-top,0px) + .6rem);width:max-content;max-width:calc(100% - 1.5rem);margin:.6rem auto 0;justify-content:flex-start;align-items:center;gap:.25rem;padding:.4rem;border:2px solid transparent;border-radius:99px;background:linear-gradient(#063b47,#063b47) padding-box,linear-gradient(90deg,#40d9de,#ffb36b) border-box;box-shadow:0 8px 24px #063b4740;scrollbar-width:none}
+nav a{padding:.3rem .85rem;border-radius:99px;transition:background .2s,transform .2s}
+nav a:hover{transform:translateY(-2px);background:#ffffff1f}
+nav a.on,nav a.logo{background:linear-gradient(90deg,#40d9de,#ffb36b);color:#063b47;font-weight:600}
+nav a.logo{font-family:Sora,system-ui,sans-serif}
+@media(prefers-reduced-motion:reduce){nav a{transition:none}nav a:hover{transform:none}}
+</style></head><body><nav aria-label="Sections"><a class="logo" href="#about" aria-label="Back to top">HD</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <main>
 <section id="about">
 <h1>Hedi Dhakar</h1>
@@ -125,4 +148,9 @@ h2{color:#b45309}
 <script>
 const b=document.querySelectorAll('button');
 b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));document.querySelectorAll('article').forEach(a=>a.hidden=x.dataset.f!=='all'&&a.dataset.t!==x.dataset.f)});
-</script></body></html>
+</script><script>
+const links=[...document.querySelectorAll('nav a:not(.logo)')];
+function mark(){let c=links[0];links.forEach(a=>{const e=document.querySelector(a.getAttribute('href'));if(e&&e.getBoundingClientRect().top<innerHeight*.4)c=a});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)c=links[links.length-1];if(!c.classList.contains('on')){links.forEach(a=>a.classList.toggle('on',a===c));const n=c.parentNode;n.scrollTo({left:c.offsetLeft-n.clientWidth/2+c.clientWidth/2})}}
+addEventListener('scroll',mark,{passive:true});mark();
+</script>
+</body></html>
