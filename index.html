@@ -4,9 +4,9 @@
 <meta name="claude:search" content="Portfolio of Hedi Dhakar, a telecommunications engineering student focused on cybersecurity. Visitors read about projects, filter them by defence, offence or build work, and follow links to GitHub and LinkedIn. A clean navy and white one-page site.">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f6fa;--ink:#14213d;--soft:#4d5b75;--line:#c9d3e3;--accent:#1f4fbf;--on:#fff;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1a30;--ink:#e8eefb;--soft:#a9b6d1;--line:#2b3b5e;--accent:#8fb0ff;--on:#0f1a30;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0f1a30;--ink:#e8eefb;--soft:#a9b6d1;--line:#2b3b5e;--accent:#8fb0ff;--on:#0f1a30;color-scheme:dark}
+:root{--bg:#f3f6fa;--ink:#14213d;--soft:#4d5b75;--line:#c9d3e3;--accent:#0b7f75;--on:#fff;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1a30;--ink:#e8eefb;--soft:#a9b6d1;--line:#2b3b5e;--accent:#40e0d0;--on:#0f1a30;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1a30;--ink:#e8eefb;--soft:#a9b6d1;--line:#2b3b5e;--accent:#40e0d0;--on:#0f1a30;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 'IBM Plex Sans',system-ui,sans-serif}
 main{max-width:52rem;margin:auto;padding:3rem 1.25rem}
 h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0}
@@ -19,29 +19,30 @@ button[aria-pressed=true]{background:var(--accent);color:var(--on)}
 article,.row{border-top:1px solid var(--line);padding:1.4rem 0}
 [hidden]{display:none}
 
-:root{--bg:#04060d!important;--ink:#eef2ff!important;--soft:#9aa6c4!important;--line:#202a45!important;--accent:#6ea8ff!important;--on:#04060d!important;color-scheme:dark!important}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem;background:#04060d}
+:root{--bg:#040a0c!important;--ink:#eef2ff!important;--soft:#9aa6c4!important;--line:#1e3a40!important;--accent:#40e0d0!important;--on:#040a0c!important;color-scheme:dark!important}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem;background:#040a0c}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-nav{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:#04060df2;border-bottom:1px solid var(--line);display:flex;gap:1.25rem;justify-content:center;overflow-x:auto;padding:.9rem 1rem;white-space:nowrap}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:#040a0cf2;border-bottom:1px solid var(--line);display:flex;gap:1.25rem;justify-content:center;overflow-x:auto;padding:.9rem 1rem;white-space:nowrap}
 nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--accent)}
-h1{background:linear-gradient(90deg,#eef2ff,#6ea8ff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em}
+h1{background:linear-gradient(90deg,#eef2ff,#40e0d0);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em}
 #about{min-height:60vh;display:flex;flex-direction:column;justify-content:center}
-article,.row{border:1px solid var(--line);border-radius:12px;background:#0b1020;padding:1.4rem;margin-bottom:1rem}
+article,.row{border:1px solid var(--line);border-radius:12px;background:#0a171a;padding:1.4rem;margin-bottom:1rem}
 ul{padding-left:1.2rem}figure img{border-radius:8px}
 
-body{background:radial-gradient(60rem 30rem at 80% -5%,#1b2f6b88,transparent),radial-gradient(40rem 30rem at 0 30%,#3b1f6b44,transparent),#04060d}
+body{background:radial-gradient(60rem 30rem at 80% -5%,#0f6b6488,transparent),radial-gradient(40rem 30rem at 0 30%,#8a4f2444,transparent),#040a0c}
 main{max-width:62rem}
 #about{min-height:80vh;align-items:center;text-align:center}
-h1{font-size:clamp(3rem,12vw,6.5rem);background-image:linear-gradient(90deg,#6ea8ff,#b794ff)}
+h1{font-size:clamp(3rem,12vw,6.5rem);background-image:linear-gradient(90deg,#40e0d0,#ffb877)}
 h2{font-size:2rem;text-align:center;margin:6rem 0 1.75rem}
 .cta{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}
 .cta a{border:1px solid var(--accent);border-radius:99px;padding:.6rem 1.4rem;text-decoration:none}
-.cta a:first-child{background:linear-gradient(90deg,#6ea8ff,#b794ff);color:#04060d;border:0;font-weight:500}
+.cta a:first-child{background:linear-gradient(90deg,#40e0d0,#ffb877);color:#040a0c;border:0;font-weight:500}
 div[role=group]{text-align:center;margin-bottom:1rem}button{border-radius:99px}
-article,.row{background:linear-gradient(160deg,#101833,#090d1b);border-radius:18px;transition:border-color .2s}
-article:hover,.row:hover{border-color:#6ea8ff}
+article,.row{background:linear-gradient(160deg,#0c2025,#081316);border-radius:18px;transition:border-color .2s}
+article:hover,.row:hover{border-color:#40e0d0}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none}
 .chips li{border:1px solid var(--line);border-radius:99px;padding:.15rem .8rem;font-size:.9rem}
+h2{color:#ffb877}
 </style></head><body><nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <main>
 <section id="about">
